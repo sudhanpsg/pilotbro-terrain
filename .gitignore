@@ -1,0 +1,4 @@
+states_zip/
+.DS_Store
+*.zip
+*.tar.gz
